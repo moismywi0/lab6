@@ -1,0 +1,33 @@
+.home {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.button {
+  padding: 10px 20px;
+  background-color: #6a3fb5;
+  color: white;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #4e2a8e;
+}
+
+@media (max-width: 600px) {
+  .home {
+    margin: 20px auto;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}

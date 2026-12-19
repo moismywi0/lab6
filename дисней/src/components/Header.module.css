@@ -1,0 +1,44 @@
+.header {
+  background-color: #1b2a6b;
+  color: white;
+  padding: 15px 20px;
+  border-bottom: 4px solid #f5c542;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #f5c542;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.link {
+  color: white;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #f5c542;
+}
+
+/* Мобильная версия: шапка становится колонкой */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
